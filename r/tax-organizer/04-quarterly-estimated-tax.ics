@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Tax Season Organizer 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tax-organizer-quarterly@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270115T090000
+DTEND:20270115T091500
+RRULE:FREQ=MONTHLY;BYMONTH=1,4,6,9;BYMONTHDAY=15
+SUMMARY:Tax Season: Quarterly estimated tax
+DESCRIPTION:Side hustle or self-employed? Estimated tax payments are usual
+ ly due around now. Log it on your Estimated Tax page. Check IRS.gov for t
+ he exact date. (from your Tax Season Organizer by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quarterly estimated tax
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

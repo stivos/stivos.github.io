@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Tax Season Organizer 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tax-organizer-gather@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270201T090000
+DTEND:20270201T091500
+SUMMARY:Tax Season: Gather your tax forms
+DESCRIPTION:Most W-2s and 1099s have arrived. Open your Document Checklist
+  and tick off what you have. (from your Tax Season Organizer by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gather your tax forms
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

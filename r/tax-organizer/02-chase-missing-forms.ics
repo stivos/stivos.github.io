@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Tax Season Organizer 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tax-organizer-chase@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270216T090000
+DTEND:20270216T091500
+SUMMARY:Tax Season: Chase missing forms
+DESCRIPTION:Anything still unticked on your Document Checklist? Log in to 
+ the account or ask the payer for a copy. (from your Tax Season Organizer 
+ by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chase missing forms
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

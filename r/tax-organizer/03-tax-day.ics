@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Tax Season Organizer 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tax-organizer-taxday@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270415T090000
+DTEND:20270415T093000
+SUMMARY:Tax Season: Tax day: file or extend
+DESCRIPTION:Federal filing deadline for most people. File your return or r
+ equest an extension today. (from your Tax Season Organizer by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tax day: file or extend
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tax day: file or extend
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
