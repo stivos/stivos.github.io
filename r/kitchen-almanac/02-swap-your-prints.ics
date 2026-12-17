@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Kitchen Almanac//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kitchen-almanac-swap@stivos
+DTSTAMP:20261216T000000Z
+DTSTART:20261221T100000
+DTEND:20261221T101500
+RRULE:FREQ=YEARLY;BYMONTH=3,6,9,12;BYMONTHDAY=21
+SUMMARY:Kitchen Almanac: Swap your prints
+DESCRIPTION:New season. Move your charts around: the tea chart by the kett
+ le in winter\, cocktails on the bar cart in summer. (from your Kitchen Al
+ manac prints by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Swap your prints
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

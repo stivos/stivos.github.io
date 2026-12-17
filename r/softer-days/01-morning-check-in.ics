@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Softer Days Journal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:softerdays-morning@stivos
+DTSTAMP:20261216T000000Z
+DTSTART:20261221T083000
+DTEND:20261221T083500
+RRULE:FREQ=DAILY
+SUMMARY:Softer Days: Morning check-in
+DESCRIPTION:Open Softer Days and do your two-minute check-in. How are you,
+  really? (from your Softer Days journal by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morning check-in
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

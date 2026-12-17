@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Softer Days Journal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:softerdays-gratitude@stivos
+DTSTAMP:20261216T000000Z
+DTSTART:20261221T210000
+DTEND:20261221T210500
+RRULE:FREQ=DAILY
+SUMMARY:Softer Days: Evening gratitude
+DESCRIPTION:Write down three good things from today, however small. (from 
+ your Softer Days journal by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Evening gratitude
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
