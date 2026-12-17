@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Home Reset Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-reset-dishfilter@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270106T190000
+DTEND:20270106T191000
+RRULE:FREQ=MONTHLY
+SUMMARY:Home Reset: Clean the dishwasher filter
+DESCRIPTION:Twist out the filter\, rinse under hot water\, scrub with a so
+ ft brush\, refit. (from your Home Reset planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Clean the dishwasher filter
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

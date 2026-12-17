@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Home Reset Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-reset-smoke@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270102T100000
+DTEND:20270102T100500
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Home Reset: Test smoke + CO alarms
+DESCRIPTION:Press the test button on every smoke and CO alarm. Replace bat
+ teries if one chirps. (from your Home Reset planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Test smoke + CO alarms
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

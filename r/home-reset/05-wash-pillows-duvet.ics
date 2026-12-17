@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Home Reset Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-reset-pillows@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270123T100000
+DTEND:20270123T102000
+RRULE:FREQ=MONTHLY;INTERVAL=3
+SUMMARY:Home Reset: Wash pillows + duvet
+DESCRIPTION:Check the care labels\, wash\, and dry fully before putting ba
+ ck. (from your Home Reset planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wash pillows + duvet
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Home Reset Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-reset-mattress@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270117T100000
+DTEND:20270117T101000
+RRULE:FREQ=MONTHLY;INTERVAL=6
+SUMMARY:Home Reset: Rotate the mattress
+DESCRIPTION:Rotate head to foot (flip only if it's two-sided). Vacuum the 
+ top while it's bare. (from your Home Reset planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rotate the mattress
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

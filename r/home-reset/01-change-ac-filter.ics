@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Home Reset Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-reset-filter@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270109T100000
+DTEND:20270109T101500
+RRULE:FREQ=MONTHLY;INTERVAL=3
+SUMMARY:Home Reset: Change the AC / furnace filter
+DESCRIPTION:Swap the HVAC filter. Write the size on your Home Care page so
+  you buy the right one. (from your Home Reset planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Change the AC / furnace filter
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

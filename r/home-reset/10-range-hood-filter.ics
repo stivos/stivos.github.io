@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Home Reset Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-reset-hood@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270124T100000
+DTEND:20270124T101500
+RRULE:FREQ=MONTHLY;INTERVAL=3
+SUMMARY:Home Reset: Degrease the range hood filter
+DESCRIPTION:Soak the metal filter in hot water with dish soap and baking s
+ oda\, scrub\, dry\, refit. (from your Home Reset planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Degrease the range hood filter
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

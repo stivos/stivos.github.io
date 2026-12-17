@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Home Reset Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-reset-washer@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270107T190000
+DTEND:20270107T190500
+RRULE:FREQ=MONTHLY
+SUMMARY:Home Reset: Run a washer cleaning cycle
+DESCRIPTION:Run the empty hot cleaning cycle\, then leave the door open to
+  dry. (from your Home Reset planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Run a washer cleaning cycle
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

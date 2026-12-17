@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Home Reset Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:home-reset-dryer@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270116T100000
+DTEND:20270116T103000
+RRULE:FREQ=MONTHLY;INTERVAL=6
+SUMMARY:Home Reset: Clean the dryer vent duct
+DESCRIPTION:Pull the dryer out\, clear lint from the duct and outside vent
+ . Lint build-up is a fire risk. (from your Home Reset planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Clean the dryer vent duct
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
