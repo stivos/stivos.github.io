@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//No-Spend January//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:no-spend-nightly@stivos
+DTSTAMP:20261218T000000Z
+DTSTART:20270101T210000
+DTEND:20270101T210500
+RRULE:FREQ=DAILY;COUNT=31
+SUMMARY:No-Spend January: Nightly check-in
+DESCRIPTION:2 minutes: open your calendar page. Spent $0 today? Fill the s
+ quare red. Spent something? Write the amount. Any wants today go on the W
+ ant List. (from your No-Spend January Challenge by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nightly check-in
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

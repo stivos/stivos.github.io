@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//No-Spend January//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:no-spend-sunday@stivos
+DTSTAMP:20261218T000000Z
+DTSTART:20270103T180000
+DTEND:20270103T181500
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=5
+SUMMARY:No-Spend January: Sunday review
+DESCRIPTION:15 minutes: fill in this week's check-in. Then open your Want 
+ List: anything past 48 hours gets a verdict\, bought or skipped. (from yo
+ ur No-Spend January Challenge by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday review
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
