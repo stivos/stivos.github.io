@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Night Shift 2027 Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:digital-planner-month@stivos
+DTSTAMP:20261217T000000Z
+DTSTART:20270101T090000
+DTEND:20270101T092000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:Night Shift: Monthly review
+DESCRIPTION:Do last month's review\, color your Year in Pixels\, and set t
+ his month's focus. (from your Night Shift 2027 planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
