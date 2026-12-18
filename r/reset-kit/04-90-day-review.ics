@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//New Year Reset Kit//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reset-kit-review@stivos
+DTSTAMP:20261218T000000Z
+DTSTART:20270401T190000
+DTEND:20270401T194500
+SUMMARY:Reset Kit: 90-day review
+DESCRIPTION:Your sprint is done. Open the 90-Day Review page: what worked\
+ , what didn't\, and your next 90 days. (from your New Year Reset Kit by S
+ tivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:90-day review
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

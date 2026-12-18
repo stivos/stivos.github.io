@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//New Year Reset Kit//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reset-kit-checkin@stivos
+DTSTAMP:20261218T000000Z
+DTSTART:20270103T180000
+DTEND:20270103T181500
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=13
+SUMMARY:Reset Kit: Sprint check-in
+DESCRIPTION:15 minutes: fill in this week's proof on your 90-Day Sprint pa
+ ge and pick next week's one move. (from your New Year Reset Kit by Stivos
+ )
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sprint check-in
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

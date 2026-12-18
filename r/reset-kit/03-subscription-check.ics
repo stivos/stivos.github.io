@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//New Year Reset Kit//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reset-kit-subs@stivos
+DTSTAMP:20261218T000000Z
+DTSTART:20270201T090000
+DTEND:20270201T091000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:Reset Kit: Subscription check
+DESCRIPTION:10 minutes: scan your bank app for new or forgotten subscripti
+ ons. Add them to your Audit and decide: keep or cut. (from your New Year 
+ Reset Kit by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Subscription check
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
