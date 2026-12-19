@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//2027 Reading Journal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reading-journal-review@stivos
+DTSTAMP:20261219T000000Z
+DTSTART:20271231T190000
+DTEND:20271231T200000
+SUMMARY:Workout: Year in review
+DESCRIPTION:Open Year and your Year in Review page. Best book\, best month
+ \, and your 2028 goal. (from your 2027 Reading Journal by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Year in review
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

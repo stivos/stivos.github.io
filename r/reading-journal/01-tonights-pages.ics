@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//2027 Reading Journal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reading-journal-tonight@stivos
+DTSTAMP:20261219T000000Z
+DTSTART:20270101T213000
+DTEND:20270101T214500
+RRULE:FREQ=DAILY;UNTIL=20271231T235959Z
+SUMMARY:Workout: Tonight's pages
+DESCRIPTION:Open Tonight in your Reading Journal. Read the yellow number\,
+  then log the page you stop on. (from your 2027 Reading Journal by Stivos
+ )
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tonight's pages
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
