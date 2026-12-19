@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//2027 Vision Board Kit//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vision-board-season@stivos
+DTSTAMP:20261219T000000Z
+DTSTART:20270401T190000
+DTEND:20270401T193000
+RRULE:FREQ=MONTHLY;INTERVAL=3;COUNT=3
+SUMMARY:Vision board: Still true?
+DESCRIPTION:30 minutes: open the Still true? page. What do you keep\, chan
+ ge or let go? Then fill in next quarter's 90-day plan. (from your 2027 Vi
+ sion Board Kit by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Still true?
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

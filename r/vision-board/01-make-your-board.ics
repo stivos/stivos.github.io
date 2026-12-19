@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//2027 Vision Board Kit//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vision-board-board@stivos
+DTSTAMP:20261219T000000Z
+DTSTART:20270101T100000
+DTEND:20270101T110000
+SUMMARY:Vision board: Make your board
+DESCRIPTION:Pour a coffee and give yourself an hour. Pick your one word\, 
+ choose a board layout and cut out the words that feel like your year. (fr
+ om your 2027 Vision Board Kit by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Make your board
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
