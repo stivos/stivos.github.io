@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//2027 Habit Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:habit-tracker-yearend@stivos
+DTSTAMP:20261218T000000Z
+DTSTART:20271231T190000
+DTEND:20271231T200000
+SUMMARY:Habits: Year-end review
+DESCRIPTION:Your year pages are full. Open the Year-End Review: count the 
+ squares\, name the habit that changed you\, and plan 2028. (from your 202
+ 7 Habit Tracker by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Year-end review
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
