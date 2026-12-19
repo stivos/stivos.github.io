@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//2027 Workout Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fitness-tracker-block@stivos
+DTSTAMP:20261219T000000Z
+DTSTART:20270329T090000
+DTEND:20270329T093000
+RRULE:FREQ=WEEKLY;INTERVAL=12;COUNT=3
+SUMMARY:Workout: New 12-week block
+DESCRIPTION:A new block starts today. Look at Progress\, keep your numbers
+ \, and stay with your program or switch to another one. (from your 2027 W
+ orkout Tracker by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New 12-week block
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

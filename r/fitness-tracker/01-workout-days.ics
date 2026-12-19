@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//2027 Workout Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fitness-tracker-days@stivos
+DTSTAMP:20261219T000000Z
+DTSTART:20270104T180000
+DTEND:20270104T183000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;UNTIL=20271231T235959Z
+SUMMARY:Workout: Workout day
+DESCRIPTION:Open Today in your tracker. It shows every exercise and exactl
+ y what to lift. Log your sets when you're done. (from your 2027 Workout T
+ racker by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Workout day
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
