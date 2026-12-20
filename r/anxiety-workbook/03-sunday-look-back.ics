@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Anxiety Relief Workbook//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anxiety-workbook-sunday@stivos
+DTSTAMP:20261220T000000Z
+DTSTART:20270103T190000
+DTEND:20270103T191000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Calm: Sunday look-back
+DESCRIPTION:Update page 12 or open the sheet's Patterns tab. Pick one tool
+  to lean on next week. (from your Anxiety Relief Workbook by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday look-back
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

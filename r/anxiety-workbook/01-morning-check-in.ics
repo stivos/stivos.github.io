@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Anxiety Relief Workbook//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anxiety-workbook-morning@stivos
+DTSTAMP:20261220T000000Z
+DTSTART:20270101T080000
+DTEND:20270101T080500
+RRULE:FREQ=DAILY
+SUMMARY:Calm: Morning check-in
+DESCRIPTION:30 seconds on page 9 before your phone: one number\, one hones
+ t line\, one plan. (from your Anxiety Relief Workbook by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morning check-in
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
