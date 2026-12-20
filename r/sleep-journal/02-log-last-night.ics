@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Sleep and Wind-Down Journal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sleep-journal-morning@stivos
+DTSTAMP:20261220T000000Z
+DTSTART:20270102T070000
+DTEND:20270102T070500
+RRULE:FREQ=DAILY
+SUMMARY:Sleep: Log last night
+DESCRIPTION:20 seconds: lights out\, woke up\, how rested\, tick what you 
+ did yesterday. (from your Sleep & Wind-Down Journal by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Log last night
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

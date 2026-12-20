@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Sleep and Wind-Down Journal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sleep-journal-lamp@stivos
+DTSTAMP:20261220T000000Z
+DTSTART:20270101T214500
+DTEND:20270101T220000
+RRULE:FREQ=DAILY
+SUMMARY:Sleep: Lamp hour: screens off
+DESCRIPTION:Screens off\, lamp on\, phone charges outside the bedroom. One
+  hour to lights out. Change the time to match your Tonight page. (from yo
+ ur Sleep & Wind-Down Journal by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lamp hour: screens off
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

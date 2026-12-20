@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Sleep and Wind-Down Journal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sleep-journal-sunday@stivos
+DTSTAMP:20261220T000000Z
+DTSTART:20270103T190000
+DTEND:20270103T191500
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Sleep: Sunday look-back
+DESCRIPTION:Shade this week's night ruler and read what helped. Pick one h
+ abit to keep next week. (from your Sleep & Wind-Down Journal by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday look-back
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
