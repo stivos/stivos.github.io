@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//5-Year Memory Journal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:five-year-memory-journal-line@stivos
+DTSTAMP:20261221T000000Z
+DTSTART:20270101T210000
+DTEND:20270101T210500
+RRULE:FREQ=DAILY
+SUMMARY:One line for today
+DESCRIPTION:60 seconds: open today's page\, read last year's line\, write 
+ one sentence. (from your 5-Year Memory Journal by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:One line for today
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
