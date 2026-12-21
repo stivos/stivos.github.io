@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Spring Semester Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spring-semester-planner-due@stivos
+DTSTAMP:20261221T000000Z
+DTSTART:20270111T080000
+DTEND:20270111T080500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:Semester: Check what's due
+DESCRIPTION:2 minutes: glance at Due This Week and your exam countdown. (f
+ rom your Spring Semester Planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Check what's due
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

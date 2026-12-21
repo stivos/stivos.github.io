@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Spring Semester Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spring-semester-planner-week@stivos
+DTSTAMP:20261221T000000Z
+DTSTART:20270110T190000
+DTEND:20270110T191500
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Semester: Plan your week
+DESCRIPTION:15 minutes: check what's due this week\, update priorities and
+  block study time before Monday. (from your Spring Semester Planner by St
+ ivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plan your week
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
