@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Debt Payoff Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:debt-payoff-tracker-payday@stivos
+DTSTAMP:20261221T000000Z
+DTSTART:20270101T090000
+DTEND:20270101T091000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1,15
+SUMMARY:Debt: Payday: log your payment
+DESCRIPTION:5 minutes: log minimum and extra payments in your Payment Log 
+ and update your balances. (from your Debt Payoff Tracker by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payday: log your payment
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
