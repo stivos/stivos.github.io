@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Ordinary, Lovely//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ordinary-lovely-full-flower@stivos
+DTSTAMP:20261223T000000Z
+DTSTART:20270105T204000
+DTEND:20270105T205000
+RRULE:FREQ=DAILY;INTERVAL=5;COUNT=18
+SUMMARY:Ordinary\, Lovely: A full flower
+DESCRIPTION:Turn to the look-back page and pick the best small thing. Chan
+ ge the first day to your Day 5. (from your Ordinary\, Lovely journal by S
+ tivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:A full flower
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

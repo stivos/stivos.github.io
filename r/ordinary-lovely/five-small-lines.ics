@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Ordinary, Lovely//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ordinary-lovely-five-lines@stivos
+DTSTAMP:20261223T000000Z
+DTSTART:20270101T203000
+DTEND:20270101T203500
+RRULE:FREQ=DAILY;COUNT=90
+SUMMARY:Ordinary\, Lovely: Five small lines
+DESCRIPTION:Open today's page\, write five small lines and color the petal
+ s. Undated journal: change the first day to your Day 1. (from your Ordina
+ ry\, Lovely journal by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Five small lines
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
