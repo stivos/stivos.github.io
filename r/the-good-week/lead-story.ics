@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//The Good Week//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-good-week-lead-story@stivos
+DTSTAMP:20261223T000000Z
+DTSTART:20270103T170000
+DTEND:20270103T171000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:The Good Week: Write this week's lead story
+DESCRIPTION:Print a fresh page. Pick the one thing that makes this week co
+ unt\, then fill Monday first. (from your Good Week planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Write this week's lead story
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

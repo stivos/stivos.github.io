@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//The Good Week//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-good-week-corrections@stivos
+DTSTAMP:20261223T000000Z
+DTSTART:20270101T150000
+DTEND:20270101T151000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:The Good Week: File your corrections
+DESCRIPTION:Move what did not happen to Corrections\, then close the week.
+  The weekend stays light. (from your Good Week planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:File your corrections
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
