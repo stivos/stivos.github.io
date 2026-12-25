@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Box by Box//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:box-by-box-moving-day@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270203T070000
+DTEND:20270203T080000
+SUMMARY:Moving day: open box 1 first
+DESCRIPTION:Keys\, chargers\, kettle\, box list. Change the date to your 
+ moving day. (from your Box by Box by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Moving day: open box 1 first
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

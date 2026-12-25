@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Box by Box//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:box-by-box-new-address@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270120T100000
+DTEND:20270120T103000
+SUMMARY:Tell them your new address
+DESCRIPTION:Work down the address list. Move this to two weeks before mov
+ ing day. (from your Box by Box by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tell them your new address
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

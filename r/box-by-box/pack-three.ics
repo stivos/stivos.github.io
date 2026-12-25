@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Box by Box//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:box-by-box-pack-three@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270104T190000
+DTEND:20270104T193000
+RRULE:FREQ=DAILY;COUNT=30
+SUMMARY:Pack three boxes
+DESCRIPTION:Pack three\, number them\, write them in the box list. Change
+  the first day to 30 days before your move. (from your Box by Box by Sti
+ vos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pack three boxes
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
