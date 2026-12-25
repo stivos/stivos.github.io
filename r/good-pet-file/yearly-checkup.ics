@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Field Guide to Your Pet//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:good-pet-file-yearly-checkup@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270301T090000
+DTEND:20270301T092000
+RRULE:FREQ=YEARLY
+SUMMARY:Book the yearly checkup
+DESCRIPTION:Check which shots run out this year and call the vet. Move th
+ is to a month before they are due. (from your Field Guide to Your Pet by
+  Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book the yearly checkup
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
