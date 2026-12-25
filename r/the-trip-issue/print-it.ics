@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//The Trip Issue//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-trip-issue-print-it@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270615T190000
+DTEND:20270615T200000
+SUMMARY:Finish the issue
+DESCRIPTION:Pick the cover photo and fill the last pages while it still f
+ eels close. Move this to one week after your trip. (from your The Trip I
+ ssue by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Finish the issue
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

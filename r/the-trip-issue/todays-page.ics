@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//The Trip Issue//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-trip-issue-todays-page@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270601T210000
+DTEND:20270601T211000
+RRULE:FREQ=DAILY;COUNT=7
+SUMMARY:Write today's page
+DESCRIPTION:One photo\, one line\, before you forget the name of the plac
+ e. Change the first day to the start of your trip. (from your The Trip I
+ ssue by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Write today's page
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
