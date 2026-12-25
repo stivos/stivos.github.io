@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Before It Fades//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:before-it-fades-write-it-down@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270101T070000
+DTEND:20270101T070500
+RRULE:FREQ=DAILY;COUNT=60
+SUMMARY:Write it down before it fades
+DESCRIPTION:Lie still for a second\, then write the first line. Set this 
+ to your usual wake-up time. (from your Before It Fades by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Write it down before it fades
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

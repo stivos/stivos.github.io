@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Before It Fades//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:before-it-fades-what-came-back@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270103T190000
+DTEND:20270103T191500
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=8
+SUMMARY:What keeps coming back?
+DESCRIPTION:Open the patterns pages and add this week. Change the first d
+ ay to match your start. (from your Before It Fades by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:What keeps coming back?
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
