@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//One small number//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-small-number-new-prices@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270110T100000
+DTEND:20270110T102000
+RRULE:FREQ=YEARLY
+SUMMARY:Update the prices
+DESCRIPTION:Prices change. Go through the list\, fix the amounts and find
+  your number again. (from your One small number by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Update the prices
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
