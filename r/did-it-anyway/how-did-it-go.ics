@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Scared. Did it anyway. journal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:did-it-anyway-how-did-it-go@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270108T170000
+DTEND:20270108T171000
+RRULE:FREQ=WEEKLY;BYDAY=FR;COUNT=50
+SUMMARY:How did it really go?
+DESCRIPTION:Open the orange page and write what really happened. Then put
+  both numbers on your list. (from your Scared. Did it anyway. journal by
+  Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:How did it really go?
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

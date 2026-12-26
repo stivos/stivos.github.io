@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Scared. Did it anyway. journal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:did-it-anyway-one-brave-thing@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270104T083000
+DTEND:20270104T084000
+RRULE:FREQ=WEEKLY;BYDAY=MO;COUNT=50
+SUMMARY:One brave thing this week
+DESCRIPTION:Pick one small brave thing and fill in the blue page. Change 
+ the first day to match your start. (from your Scared. Did it anyway. jou
+ rnal by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:One brave thing this week
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
