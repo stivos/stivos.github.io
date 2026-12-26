@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Run your shop planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:run-your-shop-plan-the-week@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270104T090000
+DTEND:20270104T091000
+RRULE:FREQ=WEEKLY;BYDAY=MO;COUNT=52
+SUMMARY:Plan the week in the shop
+DESCRIPTION:Open this week and fill in the six rows. One job a day is eno
+ ugh. (from your Run your shop planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plan the week in the shop
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

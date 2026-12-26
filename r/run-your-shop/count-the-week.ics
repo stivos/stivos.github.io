@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//Run your shop planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:run-your-shop-count-the-week@stivos
+DTSTAMP:20261224T000000Z
+DTSTART:20270109T110000
+DTEND:20270109T111000
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=52
+SUMMARY:Count the week
+DESCRIPTION:Write down what you sold and what you kept. Then close the sh
+ op until Monday. (from your Run your shop planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Count the week
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
