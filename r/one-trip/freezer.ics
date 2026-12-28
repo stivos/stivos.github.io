@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stivos//One Trip//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-trip-freezer@stivos
+DTSTAMP:20261227T000000Z
+DTSTART:20270101T200000
+DTEND:20270101T200500
+RRULE:FREQ=DAILY
+SUMMARY:One trip: Look at tomorrow’s dinner
+DESCRIPTION:Does anything need to come out of the freezer? (from your One
+  trip meal planner by Stivos)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Look at tomorrow’s dinner
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
