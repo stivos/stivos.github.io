@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pancakes and pajamas invitation | Stivos</title>
+<script>
+  // Paste your Canva link between the quotes. This is the only line to change.
+  const CANVA_LINK = "https://www.canva.com/design/DAHfCl7nGTc/F7VmUzqaCBEsAkuMnwMdGw/view?utm_content=DAHfCl7nGTc&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview";
+</script>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; padding: 48px 24px; background: #FFDF7E; color: #6B2A0B; font: 20px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 460px; margin: 0 auto; }
+  img { display: block; width: 220px; margin-bottom: 32px; }
+  h1 { font-size: 40px; line-height: 1.08; font-weight: 700; margin-bottom: 24px; }
+  ol { padding-left: 1.2em; margin-bottom: 32px; }
+  li { margin-bottom: 10px; }
+  a.open { display: inline-block; padding: 16px 28px; background: #6B2A0B; color: #FFFAEC; text-decoration: none; }
+  a.open:focus-visible { outline: 3px solid #6B2A0B; outline-offset: 4px; }
+  p.small { margin-top: 32px; font-size: 17px; }
+</style>
+</head>
+<body>
+<main>
+  <img src="card.jpg" width="220" height="308" alt="Yellow striped birthday invitation with a tall stack of pancakes and seven candles">
+  <h1>Your pancake invitation is in Canva</h1>
+  <ol>
+    <li>Open it and sign in to Canva. A free account works.</li>
+    <li>If Canva opens the design itself, choose File, then Make a copy, before you type anything.</li>
+    <li>Tap any line and write your own.</li>
+  </ol>
+  <a class="open" id="open" href="#">Open the template</a>
+  <p class="small" id="note">Need help? Message Stivos on Etsy.</p>
+</main>
+<script>
+  const button = document.getElementById("open");
+  if (CANVA_LINK.startsWith("https://")) {
+    button.href = CANVA_LINK;
+  } else {
+    button.remove();
+    document.getElementById("note").textContent = "The template link is being updated. Message Stivos on Etsy and we will send it to you.";
+  }
+</script>
+</body>
+</html>
